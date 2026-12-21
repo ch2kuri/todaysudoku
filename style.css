@@ -1,0 +1,33 @@
+h1 {
+    font-size: max(42px, 4vw);
+    line-height: 0.5;
+}
+h2 {
+    font-size: max(18px, 2vw);
+    line-height: 1.25;
+}
+
+input[type="reset"],
+button {
+    width: max(120px, 18vw);
+    height: 60px;
+    font-size:  clamp(14px, 2cqw, 24px);
+}
+table {
+    width: 36vw;
+    aspect-ratio: 1 / 1;
+    container-type: inline-size;
+    font-size: clamp(10px, 10vw, 24px);
+}
+
+@media screen and (max-width: 900px) {
+    
+    input[type="reset"],
+    button {
+        width: max(320px, 40vw);
+        height: 45px;    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

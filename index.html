@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- Primary Meta Tags -->
+    <title>오늘의 스도쿠</title>
+    <meta name="title" content="오늘의 스도쿠" />
+    <meta name="description" content="스도쿠를 플레이하세요!" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://ch2kuri.github.io/todaysudoku" />
+    <meta property="og:title" content="오늘의 스도쿠" />
+    <meta property="og:description" content="스도쿠를 플레이하세요!" />
+    <meta property="og:image" content="https://i.imgur.com/PVMYMUf.png" />
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="http://ch2kuri.github.io/todaysudoku" />
+    <meta property="twitter:title" content="오늘의 스도쿠" />
+    <meta property="twitter:description" content="스도쿠를 플레이하세요!" />
+    <meta property="twitter:image" content="https://i.imgur.com/PVMYMUf.png" />
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 스도쿠</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <style>
+            #sudoku { border-collapse: collapse; border: solid thick; }
+            #sudoku colgroup, table#sudoku tbody { border: solid medium; }
+            #sudoku td { border: solid thin;  text-align: center; padding: 0; }
+       </style>
+        <h1><b>스도쿠를 플레이하세요!</b></h1>
+        <h2><b>난이도: </b>어려움</h2>
+        <table id="sudoku">
+            <colgroup><col><col><col>
+            <colgroup><col><col><col>
+            <colgroup><col><col><col>
+            <tbody>
+             <tr> <td> 1 <td> <textarea cols="2" rows="2"></textarea> <td> 3 <td> 6 <td> <textarea cols="2" rows="2"></textarea> <td> 4 <td> 7 <td> <textarea cols="2" rows="2"></textarea> <td> 9
+             <tr> <td> <textarea cols="2" rows="2"></textarea> <td> 2 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 9 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 1 <td> <textarea cols="2" rows="2"></textarea>
+             <tr> <td> 7 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 6
+            <tbody>
+             <tr> <td> 2 <td> <textarea cols="2" rows="2"></textarea> <td> 4 <td> <textarea cols="2" rows="2"></textarea> <td> 3 <td> <textarea cols="2" rows="2"></textarea> <td> 9 <td> <textarea cols="2" rows="2"></textarea> <td> 8
+             <tr> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea>
+             <tr> <td> 5 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 9 <td> <textarea cols="2" rows="2"></textarea> <td> 7 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 1
+            <tbody>
+             <tr> <td> 6 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 5 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 2
+             <tr> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 7 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea>
+             <tr> <td> 9 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 8 <td> <textarea cols="2" rows="2"></textarea> <td> 2 <td> <textarea cols="2" rows="2"></textarea> <td> <textarea cols="2" rows="2"></textarea> <td> 5
+       </table>
+<br>
+<input type="reset" value="처음부터 다시하기">
+<button type="button" onclick="alert('축하합니다!')">게임 클리어!
+</button>
+</form>
+</body>
+</html>
